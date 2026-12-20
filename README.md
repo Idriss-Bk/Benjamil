@@ -1,32 +1,31 @@
-# React + TypeScript + Vite
+# Benjamil — Restaurant Marocain à Marrakech
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Site vitrine immersif : React 19 + TypeScript + Vite + Tailwind CSS 4,
+animations GSAP (ScrollTrigger) et scène Three.js (poussière dorée +
+étoile à huit branches) dans le hero. Bilingue FR / EN.
 
-Currently, two official plugins are available:
+## Lancer le projet
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Puis ouvrir l'URL affichée (par défaut http://localhost:3000).
+
+## Aperçu rapide sans installation
+
+Ouvrir `preview.html` directement dans Chrome (version compilée autonome).
+
+## À personnaliser avant mise en ligne
+
+- Coordonnées (téléphone, WhatsApp, email, adresse) : `src/i18n/translations.ts` → `CONTACT`
+- Photos : remplacer les images de `public/images/` par les vraies photos du restaurant
+  (garder les mêmes noms de fichiers : hero, salon, interior, tagine, pastilla, couscous, tea)
+- Menu et prix : `src/i18n/translations.ts`
+
+## Build production
+
+```bash
+npm run build   # génère dist/
+```
